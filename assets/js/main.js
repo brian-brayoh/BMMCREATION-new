@@ -162,6 +162,8 @@ const posters = [
   { file: 'eid',             title: 'Eid al-Fitr greeting' },
   { file: 'birthday-bold',   title: 'Birthday post, bold type' },
   { file: 'birthday-story',  title: 'Birthday story, vertical format' },
+  { file: 'brian-mutwiri-birthday', title: 'Brian Mutwiri birthday poster' },
+  { file: 'lucy-munene-birthday',   title: 'Lucy Munene birthday poster' },
 ];
 
 const base = 'assets/images/posters/thumbs/';
